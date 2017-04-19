@@ -1,2 +1,4 @@
-Welcome to the MedievalLifeMMO wiki!
+[Home](https://github.com/Andreydemo/MedievalLifeMMO/wiki)>Requirements
+
+
 * [Functional Requirements](https://github.com/Andreydemo/MedievalLifeMMO/wiki/Functional-Requirements)
