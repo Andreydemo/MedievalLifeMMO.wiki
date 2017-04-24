@@ -1,4 +1,4 @@
-[Home](https://github.com/Andreydemo/MedievalLifeMMO/wiki) > Technologies
+[Home](https://github.com/Andreydemo/MedievalLifeMMO/wiki) > Request Structure
 
 | Bites| Are           | 
 | ------------- |:-------------:| 
