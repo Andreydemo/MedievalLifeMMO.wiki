@@ -2,8 +2,8 @@
 
 | Bites| Are           | 
 | ------------- |:-------------:| 
-| 0..3|Size of reqiest  |
-| 4..5|Operation code|
+| 0..1|Size of reqiest  |
+| 3|Operation code|
 
 example:
 
