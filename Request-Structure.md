@@ -7,17 +7,17 @@
 
 example:
 
-|Bite|value| 
-|--- |:-----:| 
-| 0  | 0x08  |
-| 1  | 0x00  |
-| 2  | 0x12  |
-| 3  | 0x34  |
-| 4  | 0x56  |
-| 5  | 0x78  |
-| 6  | 0x9a  |
-| 7  | 0xbc  |
-| 8  | 0xde  |
+|Bite| value | Description|
+|--- |:-----:| :---------:| 
+| 0  | 0x08  |    Size    |
+| 1  | 0x00  |    Size    |
+| 2  | 0x12  |   Command  |
+| 3  | 0x34  |    Stub    |
+| 4  | 0x56  |    Stub    |
+| 5  | 0x78  |    Stub    |
+| 6  | 0x9a  |    Stub    |
+| 7  | 0xbc  |    Stub    |
+| 8  | 0xde  |    Stub    |
 
 
 
