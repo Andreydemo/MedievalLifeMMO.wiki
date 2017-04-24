@@ -4,7 +4,7 @@
 
 Java Nio
 
-MMOCORE lib (based on nio)
+[MMOCORE lib](https://github.com/Andreydemo/MMOCore) (based on nio)
 
 
 ***
